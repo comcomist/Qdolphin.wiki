@@ -1,3 +1,3 @@
-developer meetup
+Developers meetup
 open meetup
 workshops 
