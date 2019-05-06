@@ -1,5 +1,5 @@
 Welcome to the [Qdolphin](https://comcomist.github.io/Qdolphin/) wiki!
-We are to open foundations based on http://hopeisback.com/()
+We are to open foundations based on http://hopeisback.com/(http://hopeisback.com/)
 please use http://t.me/hopeisback or hopeisback [at] protonmail to specify your offer for implementing [wt server](https://www.webtoolkit.eu/wt/doc/tutorial/wt.html) for qdolphin client for close groups using the hopeisback, comcomized and liquidunions .com sub domains.
 
 At the 1st phase we need many small services of vpn ,rss and omemo/xmpp and optionally storage places, while qdolphin could also store its encrypted data on the open services such as of send.firefox.com and as soon qdolphin will allow editing of publish your data on services such as pages.github.com or lab. 
